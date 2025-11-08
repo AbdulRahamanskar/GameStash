@@ -2,15 +2,8 @@
   {
     "company": "Intuites Technologies",
     "role": "Jr. Software Developer",
-    "date": "Jan 2025 – Present",
+    "date": "Sep 2025 – Present",
     "desc": "Building futuristic UIs with React.js, Tailwind, and smooth user-centric animations. Focused on performance and sleek interface logic.",
     "tech": ["React.js", "Tailwind", "JavaScript", "Figma", "Git"]
-  },
-  {
-    "company": "Freelance Projects",
-    "role": "Frontend Developer",
-    "date": "2024 – 2025",
-    "desc": "Delivered pixel-perfect websites for startups, integrating interactive layouts and responsive futuristic visuals.",
-    "tech": ["HTML", "CSS", "React", "Canva", "Responsive Design"]
   }
 ]
